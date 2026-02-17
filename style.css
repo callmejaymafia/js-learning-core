@@ -1,0 +1,51 @@
+.myDiv {
+  background-color: rgb(76, 160, 55);
+  text-align: center;
+  padding: 100px 0px;
+  color: #f9f9f9;
+}
+
+#ageNow {
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+#countLabel {
+  white-space: nowrap;
+  display: block;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.container {
+  background-color: grey;
+  text-align: center;
+  padding: 100px;
+  color: #f9f9f9;
+}
+
+.btn {
+  color: #f9f9f9;
+  background-color: black;
+  border: 1px;
+  padding: 9px;
+  border-radius: 10PX;
+}
+
+.btn:hover {
+  background-color: rgb(69, 95, 63);
+}
+
+.container1 {
+  background-color: rgb(76, 160, 55);
+  text-align: center;
+  padding: 100px;
+  color: #f9f9f9;
+}
+
+.countLabel1 {
+  padding: 20px;
+  font-size: 50px;
+  font-weight: bold;
+}

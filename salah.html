@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    div {
+      background-color: grey;
+      padding: 200px 0px;
+      text-align: center;
+      color: #ffffff;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size: 15px;
+    }
+    button {
+      padding: 9px 30px;
+      border-radius: 20px;
+      border: 2px;
+    }
+    button:hover {
+      background-color: rgb(40, 61, 61);
+      color: aliceblue;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>*****</h1>
+  <button id="message1">Show</button>
+  </div>
+
+  <script>
+    document.getElementById("message1").onclick = function(){
+      document.querySelector("h1").innerHTML = "Happy Salah Y'all, Sha No Foget To Bring My Food"
+    }
+  </script>
+</body>
+</html>

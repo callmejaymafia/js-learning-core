@@ -1,0 +1,43 @@
+<html>
+  <head>
+    <title>Event Listener</title>
+    <style>
+      .grandparent {
+        height: 200px;
+        width: 200px;
+        background-color: red;
+      }
+
+      .parent {
+        height: 130px;
+        width: 130px;
+        background-color: blue;
+      }
+
+      .child {
+        height: 60px;
+        width: 60px;
+        background-color: green;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+      }
+
+      body, div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grandparent">
+      <div class="parent">
+        <div class="child"></div>
+      </div>
+    </div>
+
+    <script src="event-listener.js"></script>
+  </body>
+</html>
